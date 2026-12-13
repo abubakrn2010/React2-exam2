@@ -7,12 +7,6 @@ import { store } from './Store/StateR'
 import { Provider } from 'react-redux'
 
 
-
-
-// https://github.com/Tol1bjon/React22_exam
-
-
-
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <Provider store={store}>
