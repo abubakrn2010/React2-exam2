@@ -8,7 +8,7 @@ import { Data, addUser, deleteUser, editUser } from './Store/Jotaistate'
 import { type RootState } from './Store/StateR'
 import { addRedux, deleteRedux, editRedux } from './Store/Reduxstate'
 
-const Combined = () => {
+const All = () => {
   const count = useCount((state) => state.count)
   const addData = useCount((state) => state.addData)
   const deletedData = useCount((state) => state.deletedData)
@@ -237,4 +237,4 @@ const Combined = () => {
 
 
 
-export default Combined
+export default All
