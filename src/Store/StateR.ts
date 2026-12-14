@@ -1,9 +1,9 @@
 import { configureStore } from '@reduxjs/toolkit'
-import CombinedRedux from './Reduxstate'
+import todos from './Reduxstate'
 
 export const store = configureStore({
   reducer: {
-    users: CombinedRedux
+    users: todos
   }
 })
 
