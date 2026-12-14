@@ -8,7 +8,7 @@ const initialState = {
   ]
 }
 
-const CombinedRedux = createSlice({
+const todos = createSlice({
   name: 'combined',
   initialState,
   reducers: {
@@ -26,6 +26,6 @@ const CombinedRedux = createSlice({
   }
 })
 
-export const { addRedux, deleteRedux, editRedux } = CombinedRedux.actions
+export const { addRedux, deleteRedux, editRedux } = todos.actions
 
-export default CombinedRedux.reducer
+export default todos.reducer
